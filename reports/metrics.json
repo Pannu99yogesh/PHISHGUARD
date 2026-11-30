@@ -1,0 +1,36 @@
+{
+    "model": "Random Forest",
+    "dataset": "UCI PhiUSIIL",
+    "training_samples": 32071,
+    "testing_samples": 7929,
+    "accuracy": 0.9694791272543827,
+    "precision": 0.9853824066823283,
+    "recall": 0.9530421610704367,
+    "f1_score": 0.9689425051334702,
+    "confusion_matrix": [
+        [
+            3912,
+            56
+        ],
+        [
+            186,
+            3775
+        ]
+    ],
+    "feature_names": [
+        "url_length",
+        "hostname_length",
+        "path_length",
+        "dot_count",
+        "hyphen_count",
+        "at_count",
+        "question_count",
+        "equal_count",
+        "digit_count",
+        "https",
+        "has_ip",
+        "suspicious_words",
+        "double_slash",
+        "subdomain_count"
+    ]
+}
